@@ -1,35 +1,24 @@
 # **Go Lab** ![Go](https://img.shields.io/badge/Go-%2320232a?style=flat&logo=go&logoColor=%2361DAFB)
 
-Welcome to the **Go Lab**! This repository serves as my personal playground to explore and master the fundamentals of Go. Each branch represents a focused learning environment for a specific Go topic, with code examples, exercises, and documentation.
+## **Get started with Go**
 
----
-
-## **Overview**
-
-The **Go Lab** is structured to:
-
-- **Practice Go concepts** through hands-on coding exercises.
-- **Document my learning journey** with detailed notes and observations.
-- Build a **strong foundation in Go fundamentals** by breaking down topics into manageable sections.
-
-The **`main`** branch acts as the central hub for documentation, while all the code and resources are organized across topic-specific branches.
+Welcome to **Branch 1.1** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
 ## **Branch Organization**
 
-Each branch contains:
+This branch contains:
 
-- **Code examples** and exercises for the topic.
-- **Summarized notes** with key points and insights in a `notes.md` file (if necessary).
+- Install Go.
+- Write some simple code.
+- Use the go command to run the code.
 
 ---
 
-## **How to Use the React Lab**
+## **How to Use This Branch**
 
-Each branch corresponds to a distinct React topic or concept. Branches are organized using a naming convention such as [branch number].[sub-branch number]. For example, code for Branch-1 Sub-1 is located in the `1.1` branch.
-
-Follow the steps below to run different branches on your local machine:
+Follow these steps:
 
 1. **Clone the repository:**
 
@@ -43,28 +32,23 @@ Follow the steps below to run different branches on your local machine:
    cd go-lab
    ```
 
-3. **Switch to a specific branch:**
-
-   - For example, to switch to branch 1.1
+3. **Switch to this branch:**
 
    ```bash
    git checkout 1.1
    ```
 
+4. **Install dependencies:**
+
    ```bash
-   npm install
+   go mod tidy
    ```
 
-4. **Follow the README instructions** in the branch to run the code.
+5. **Run the app:**
 
----
-
-## **Goals of the Go Lab**
-
-- Develop a **deep understanding of Go fundamentals**.
-- Practice Go concepts **in isolation** to enhance focus.
-- Create a comprehensive **repository of examples and notes** for future reference.
-- Progress towards building **complex Go projects** with confidence.
+   ```bash
+   go run .
+   ```
 
 ---
 
