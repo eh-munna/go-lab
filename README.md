@@ -47,7 +47,7 @@ Follow these steps:
 5. **Run the app:**
 
    ```bash
-   go run .
+   go run main.go
    ```
 
 ---
