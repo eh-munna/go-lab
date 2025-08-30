@@ -2,46 +2,76 @@ package main
 
 import "fmt"
 
-func main(){
-	 // Variable declaration
+// declaring a functions
+// suggestRecipe takes an ingredient and returns a suggested recipe
+func suggestRecipe(ingredient string) string {
+	// switch over the ingredient
+	switch ingredient {
+	case "sugar":
+		// return a recipe using sugar
+		return "You can bake a cake."
+	case "flour":
+		// return a recipe using flour
+		return "You can make bread."
+	default:
+		// return a message if the ingredient is unknown
+		return "Unknown ingredient."
+	}
+}
 
+func getNumbers(param1 int, param2 int) (int, int) {
+	add := param1 + param2
+	multiply := param1 * param2
 
-	 var a int = 10
+	return add, multiply
+}
 
-	 fmt.Println("Value of a:", a);
+// Print welcome message
 
-	 a = 20
-	 fmt.Println("New value of a:", a);
+func printWelcomeMessage() {
+	fmt.Println("Welcome to the Go Lab!")
+}
 
+// Get user input
 
-	 var b = "New Value"
-	 fmt.Println("Value of b:", b)
+func getUserInput() string {
+	var name string
 
+	fmt.Println("Enter your name:")
+	fmt.Scanln(&name)
+	return ("Hello " + name)
+}
 
+func main() {
+	age := 26
 
-	 c:= "Short Variable Declaration"
-	 fmt.Println("Value of c:", c)
+	if age >= 18 {
+		fmt.Println("You are an adult.")
+	} else {
+		fmt.Println("You are not an adult.")
+	}
 
-	 c= "New Value"
-	 fmt.Println("New value of c:", c)
+	const ingredients string = "flour"
+	switch ingredients {
+	case "sugar":
+		fmt.Println("You can bake a cake.")
+	case "flour":
+		fmt.Println("You can make bread.")
+	default:
+		fmt.Println("Unknown ingredient.")
+	}
 
-	//  variable declaration with const
+	// using function
 
-	const cannotChange = "This value cannot be changed"
-	// cannotChange = "Trying to change" // This line would cause an error if uncommented
-	fmt.Println("Testing const variable:", cannotChange);
+	result := suggestRecipe("sugar")
+	fmt.Println(result)
 
+	add, multiply := getNumbers(5, 10)
+	fmt.Println("Addition:", add, "Multiplication:", multiply)
 
-	// Try with data types
+	printWelcomeMessage()
 
-
-	const number int = 40;
-	fmt.Println("Value of number:", number)
-
-	const text string = "Hello, Go!";
-	fmt.Println("Value of text:", text);
-
-	const isStudent bool = true;
-	fmt.Println("Value of isStudent:", isStudent);
+	userInput := getUserInput()
+	fmt.Println(userInput)
 
 }

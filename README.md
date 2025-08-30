@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.1** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.3** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,9 +10,10 @@ Welcome to **Branch 1.1** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- Install Go.
-- Write some simple code.
-- Use the go command to run the code.
+- If else statements.
+- Switch statements.
+- Function declarations.
+- User input handling.
 
 ---
 
@@ -35,7 +36,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.1
+   git checkout 1.3
    ```
 
 4. **Install dependencies:**
