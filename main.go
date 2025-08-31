@@ -1,26 +1,18 @@
 package main
 
-import (
-	"fmt"
-	"go-lab/utils"
-)
+import "fmt"
 
-var globalVar = "I am a global variable"
-
-// var anotherGlobal = 42
-
-// func localFunc() {
-// localVar := "I am a local variable"
-// anotherLocal := 100
-
-// }
+var wind = "I am a wind variable"
 
 func main() {
-	fmt.Println(globalVar)
-	// fmt.Println(localVar)
 
-	// * call the Add function from utils
+	num := 18
 
-	result := utils.Add(3, 5)
-	fmt.Println("Sum:", result)
+	if num >= 18 {
+		var wind = "I am a shadowed wind variable"
+
+		fmt.Println(wind)
+	}
+	fmt.Println(wind)
+
 }

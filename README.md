@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.4** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.5** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,8 +10,7 @@ Welcome to **Branch 1.4** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- Scope.
-- Package Scope.
+- Variable shadowing examples.
 
 ---
 
@@ -34,7 +33,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.4
+   git checkout 1.5
    ```
 
 4. **Install dependencies:**
