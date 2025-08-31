@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.5** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.6** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,7 +10,9 @@ Welcome to **Branch 1.5** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- Variable shadowing examples.
+- Types of functions.
+- init function.
+- Anonymous Function and IIFE
 
 ---
 
@@ -33,7 +35,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.5
+   git checkout 1.6
    ```
 
 4. **Install dependencies:**

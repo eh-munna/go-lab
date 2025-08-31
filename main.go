@@ -2,17 +2,17 @@ package main
 
 import "fmt"
 
-var wind = "I am a wind variable"
+var myVar = "I have initial value"
 
 func main() {
-
-	num := 18
-
-	if num >= 18 {
-		var wind = "I am a shadowed wind variable"
-
-		fmt.Println(wind)
-	}
-	fmt.Println(wind)
-
+	fmt.Println("Hello, Go!")
+	fmt.Println(myVar)
 }
+
+func init() {
+	fmt.Println(myVar)
+	myVar = "My value has been changed!!!"
+}
+
+
+
