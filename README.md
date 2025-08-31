@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.3** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.4** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,10 +10,8 @@ Welcome to **Branch 1.3** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- If else statements.
-- Switch statements.
-- Function declarations.
-- User input handling.
+- Scope.
+- Package Scope.
 
 ---
 
@@ -36,7 +34,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.3
+   git checkout 1.4
    ```
 
 4. **Install dependencies:**
