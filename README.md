@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.7** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.8** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,9 +10,7 @@ Welcome to **Branch 1.7** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- Closure
-- Structs
-- Methods
+- Arrays
 
 ---
 
@@ -35,7 +33,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.7
+   git checkout 1.8
    ```
 
 4. **Install dependencies:**
