@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.6** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.7** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,9 +10,9 @@ Welcome to **Branch 1.6** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- Types of functions.
-- init function.
-- Anonymous Function and IIFE
+- Closure
+- Structs
+- Methods
 
 ---
 
@@ -35,7 +35,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.6
+   git checkout 1.7
    ```
 
 4. **Install dependencies:**
