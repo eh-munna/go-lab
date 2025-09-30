@@ -2,7 +2,7 @@
 
 ## **Get started with Go**
 
-Welcome to **Branch 1.9** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
+Welcome to **Branch 1.10** of the **Go Lab**! This branch is dedicated to practicing **Go Basics**.
 
 ---
 
@@ -10,7 +10,7 @@ Welcome to **Branch 1.9** of the **Go Lab**! This branch is dedicated to practic
 
 This branch contains:
 
-- Pointer
+- Deferred Function
 
 ---
 
@@ -33,7 +33,7 @@ Follow these steps:
 3. **Switch to this branch:**
 
    ```bash
-   git checkout 1.9
+   git checkout 1.10
    ```
 
 4. **Install dependencies:**
